@@ -19,7 +19,7 @@ class selinux::params {
       }
       $rmmod = false
     }
-    'RedHat','CentOS','Scientific': {
+    'RedHat','CentOS','Scientific','AlmaLinux': {
       if versioncmp($facts['os']['release']['major'], '8') >= 0 {
         $package_audit2allow = 'policycoreutils-python-utils'
         $restorecond = true
