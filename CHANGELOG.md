@@ -1,3 +1,5 @@
+* Fix filecontext when target contains regexps.
+
 #### 2025-02-04 - 1.0.11
 * Remove legacy facts usage.
 
