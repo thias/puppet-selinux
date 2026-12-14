@@ -1,3 +1,4 @@
+#### 2026-12-14 - 1.0.12
 * Fix filecontext when target contains regexps.
 
 #### 2025-02-04 - 1.0.11
